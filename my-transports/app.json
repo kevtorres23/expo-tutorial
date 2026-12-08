@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "little-notes",
-    "slug": "little-notes",
+    "name": "my-transports",
+    "slug": "my-transports",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "littlenotes",
+    "scheme": "mytransports",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
