@@ -1,23 +1,42 @@
 import { Text, View, StyleSheet } from "react-native";
-import { Link } from "expo-router";
+import ScreenLayout from "@/components/ScreenLayout";
+import Heading from "@/components/Heading";
+import Button from "@/components/Button";
 
 export default function Index() {
   return (
-    <View style={styles.container}>
-      <Text>¡Bienvenido a tus trayectos de la semana!</Text>
-      <Link style={styles.link} href={"/about"}>Conocer más de la app</Link>
-    </View>
+    <ScreenLayout>
+      <View style={styles.mainContainer}>
+        <View style={styles.container}>
+          <Heading text="¡Bienvenido!" />
+          <Text style={styles.normalText}>¿En qué lugares estarás hoy?</Text>
+        </View>
+        <Button label="Agregar una locación" onPress={() => ""} />
+      </View>
+    </ScreenLayout>
   );
 }
 
 const styles = StyleSheet.create({
+  mainContainer: {
+    flex: 1,
+    gap: 25,
+    width: "100%"
+  },
   container: {
     flex: 1,
-    alignItems: "center",
-    justifyContent: "center",
+    gap: 15,
+    alignItems: "flex-start",
+    justifyContent: "flex-start",
+    width: "100%",
   },
   link: {
     textDecorationLine: "underline",
     color: "blue",
+  },
+  normalText: {
+    fontSize: 16,
+    fontWeight: 400,
+    color: "#475569",
   },
 });

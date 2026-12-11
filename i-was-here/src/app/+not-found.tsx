@@ -7,7 +7,7 @@ export default function NotFoundScreen() {
       {/*Custom screen title using the Stack.Screen component*/}
       <Stack.Screen options={{ title: 'Oops! Not Found' }} />
       <View style={styles.container}>
-        <Link href="/(tabs)/index" style={styles.button}>
+        <Link href="/(tabs)" style={styles.button}>
           Regresar al inicio
         </Link>
       </View>
