@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "my-transports",
-    "slug": "my-transports",
+    "name": "i-was-here",
+    "slug": "i-was-here",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "mytransports",
+    "scheme": "iwashere",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
