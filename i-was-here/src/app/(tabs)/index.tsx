@@ -1,7 +1,9 @@
 import { Text, View, StyleSheet } from "react-native";
 import ScreenLayout from "@/components/ScreenLayout";
 import Heading from "@/components/Heading";
-import Button from "@/components/Button";
+import Subheader from "@/components/Subheader";
+import Button from "@/components/button";
+import { SymbolView } from "expo-symbols";
 
 export default function Index() {
   return (
@@ -11,7 +13,17 @@ export default function Index() {
           <Heading text="¡Bienvenido!" />
           <Text style={styles.normalText}>¿En qué lugares estarás hoy?</Text>
         </View>
-        <Button label="Agregar una locación" onPress={() => ""} />
+        <Button label="Agregar una locación" onPress={() => ""}>
+          <SymbolView
+            name={{ ios: "photo", android: "upload", web: "upload" }}
+            size={20}
+            tintColor="#fff"
+          />
+        </Button>
+      </View>
+
+      <View style={styles.mainContainer}>
+        <Subheader text="Lugares visitados" />
       </View>
     </ScreenLayout>
   );
@@ -19,13 +31,11 @@ export default function Index() {
 
 const styles = StyleSheet.create({
   mainContainer: {
-    flex: 1,
     gap: 25,
-    width: "100%"
+    width: "100%",
   },
   container: {
-    flex: 1,
-    gap: 15,
+    gap: 10,
     alignItems: "flex-start",
     justifyContent: "flex-start",
     width: "100%",
