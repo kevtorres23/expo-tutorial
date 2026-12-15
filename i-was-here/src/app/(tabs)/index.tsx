@@ -13,7 +13,7 @@ export default function Index() {
           <Heading text="¡Bienvenido!" />
           <Text style={styles.normalText}>¿En qué lugares estarás hoy?</Text>
         </View>
-        <Button label="Agregar una locación" onPress={() => ""}>
+        <Button theme="primary" label="Agregar una locación" onPress={() => ""}>
           <SymbolView
             name={{ ios: "photo", android: "upload", web: "upload" }}
             size={20}

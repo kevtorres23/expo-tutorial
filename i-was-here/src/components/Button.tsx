@@ -4,6 +4,7 @@ import { Pressable, Text, StyleSheet } from "react-native";
 type ButtonProps = {
   onPress: () => void;
   children?: React.ReactNode;
+  theme?: "primary";
   label: string;
 };
 

@@ -4,6 +4,7 @@ import {
   buttonStyle,
   controlSize,
   foregroundStyle,
+  frame,
   tint,
 } from "@expo/ui/swift-ui/modifiers";
 
@@ -26,7 +27,8 @@ export default function Button(props: ButtonProps) {
               buttonStyle("borderedProminent"),
               controlSize("large"),
               tint("#0284c7"),
-              foregroundStyle("#0284c7"),
+              foregroundStyle("#fff"),
+              frame({ width: Infinity }),
             ]}
           />
         </Host>
@@ -44,7 +46,7 @@ export default function Button(props: ButtonProps) {
             buttonStyle("borderedProminent"),
             controlSize("large"),
             tint("#0284c7"),
-            foregroundStyle("#0284c7"),
+            foregroundStyle("#fff"),
           ]}
         />
       </Host>
@@ -54,9 +56,8 @@ export default function Button(props: ButtonProps) {
 
 const styles = StyleSheet.create({
   buttonContainer: {
-    width: 320,
-    height: 68,
-    alignItems: "center",
+    width: "100%",
+    alignItems: "flex-start",
     justifyContent: "center",
   },
 });

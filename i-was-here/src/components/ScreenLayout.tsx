@@ -12,7 +12,7 @@ export default function ScreenLayout({
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    gap: 35,
+    gap: 50,
     paddingHorizontal: 30,
     paddingTop: 30,
     alignItems: "flex-start",
