@@ -1,5 +1,4 @@
 import { Host, TextInput as Input, ObservableState, useNativeState } from '@expo/ui';
-import { useCallback } from 'react';
 import { StyleSheet } from 'react-native';
 
 type InputProps = {

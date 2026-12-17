@@ -9,24 +9,8 @@ import { useState } from "react";
 import LocationModal from "@/components/LocationModal";
 
 export default function Index() {
-  const [selectedImage, setSelectedImage] = useState<string | undefined>(
-    undefined,
-  );
   const [isModalVisible, setIsModalVisible] = useState(false);
 
-  const pickImageAsync = async () => {
-    const result = await ImagePicker.launchImageLibraryAsync({
-      mediaTypes: ["images"],
-      allowsEditing: true,
-      quality: 1,
-    });
-
-    if (!result.canceled) {
-      setSelectedImage(result.assets[0].uri);
-    } else {
-      alert("No seleccionaste ninguna imagen");
-    }
-  };
 
   const onNewLocation = () => {
     setIsModalVisible(true);

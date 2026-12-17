@@ -6,6 +6,7 @@ import {
   foregroundStyle,
   frame,
   tint,
+  font
 } from "@expo/ui/swift-ui/modifiers";
 
 type ButtonProps = {
@@ -45,8 +46,9 @@ export default function Button(props: ButtonProps) {
           modifiers={[
             buttonStyle("borderedProminent"),
             controlSize("large"),
-            tint("#0284c7"),
-            foregroundStyle("#fff"),
+            tint("#bfdbfe"),
+            foregroundStyle("#0284c7"),
+            font({size: 15})
           ]}
         />
       </Host>
